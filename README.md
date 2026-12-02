@@ -174,8 +174,6 @@ Maintaining a balanced content mix can help **serve different customer preferenc
 
 # Project Files
 
-# Project Files
-
 | File | Description |
 |---|---|
 | [Raw Data](data/Netflix-Raw-Data.xlsx) | Original simulated customer dataset |
