@@ -174,13 +174,23 @@ Maintaining a balanced content mix can help **serve different customer preferenc
 
 # Project Files
 
+# Project Files
+
 | File | Description |
 |---|---|
-| [Raw Data](data/Netflix-Raw-Data.xlsx) | Original simulated customer dataset |
-| [Cleaned Data](data/Netflix-Cleaned-Data.csv) | Prepared dataset used for analysis |
-| [Python Analysis](notebooks/Netflix-Analysis.ipynb) | Python data cleaning and analysis |
-| [SQL Analysis](sql/Netflix-Analysis.sql) | SQL business analysis |
-| [Power BI Dashboard](dashboard/Netflix-Dashboard.pbix) | Power BI dashboard file |
-| [Final Report](reports/Netflix_Final_Report.pdf) | Complete project report |
-| [Dashboard Page 1](visuals/Dashboard-1.png) | Customer and subscription dashboard |
-| [Dashboard Page 2](visuals/Dashboard-2.png) | Content and engagement dashboard |
+| [Raw Data](data/Bike-Rental-Raw-Data.xlsx) | Original bike rental dataset |
+| [Cleaned Data](data/Bike-Rental-Cleaned-Data.xlsx) | Prepared dataset used for analysis |
+| [Final Report](Bike_Rental_Final_Report.pdf) | Complete project report |
+| [Python Analysis](Bike-Rental-Analysis.ipynb) | Python data preparation and analysis |
+| [SQL Analysis](Bike-Rental-Analysis.sql) | SQL business analysis |
+| [Tableau Public Dashboard](https://public.tableau.com/views/Bike_Rental_17873311789340/Dashboard2?:language=en-US&:display_count=n&:origin=viz_share_link) | Interactive Tableau dashboard |
+
+# Conclusion
+
+The analysis shows that customer behavior is influenced by **account status, subscription plan, genre, viewing time and content type**.
+
+The customer analysis identified **697 active, 89 paused and 197 cancelled customers**, creating opportunities for stronger customer retention, reactivation and churn reduction. Subscription analysis showed that **Premium has the highest customer base with 341 customers**, followed by Standard with 326 and Basic with 316.
+
+Content analysis showed stronger engagement with **Horror (45 hours)** and **Sci-Fi (44.91 hours)**, while average watch hours declined from **44.47 hours in 2022 to 41.70 hours in 2025**. The content-type analysis also showed a balanced preference between **TV Shows (507 users)** and **Movies (476 users)**.
+
+Overall, the project converts simulated customer data into practical business insights and actionable recommendations covering **customer retention, reactivation, subscription growth, content engagement, viewing activity and content strategy**.
