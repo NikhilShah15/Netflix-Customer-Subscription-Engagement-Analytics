@@ -180,7 +180,9 @@ Maintaining a balanced content mix can help **serve different customer preferenc
 |---|---|
 | [Raw Data](data/Netflix-Raw-Data.xlsx) | Original simulated customer dataset |
 | [Cleaned Data](data/Netflix-Cleaned-Data.csv) | Prepared dataset used for analysis |
-| [Final Report](reports/Netflix_Final_Report.pdf) | Complete project report |
 | [Python Analysis](notebooks/Netflix-Analysis.ipynb) | Python data cleaning and analysis |
 | [SQL Analysis](sql/Netflix-Analysis.sql) | SQL business analysis |
-| [Power BI Dashboard](dashboard/Netflix-Dashboard.pbix) | Interactive Power BI dashboard |
+| [Power BI Dashboard](dashboard/Netflix-Dashboard.pbix) | Power BI dashboard file |
+| [Final Report](reports/Netflix_Final_Report.pdf) | Complete project report |
+| [Dashboard Page 1](visuals/Dashboard-1.png) | Customer and subscription dashboard |
+| [Dashboard Page 2](visuals/Dashboard-2.png) | Content and engagement dashboard |
