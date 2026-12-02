@@ -174,16 +174,21 @@ Maintaining a balanced content mix can help **serve different customer preferenc
 
 # Project Files
 
-# Project Files
-
 | File | Description |
 |---|---|
-| [Raw Data](data/Bike-Rental-Raw-Data.xlsx) | Original bike rental dataset |
-| [Cleaned Data](data/Bike-Rental-Cleaned-Data.xlsx) | Prepared dataset used for analysis |
-| [Final Report](Bike_Rental_Final_Report.pdf) | Complete project report |
-| [Python Analysis](Bike-Rental-Analysis.ipynb) | Python data preparation and analysis |
-| [SQL Analysis](Bike-Rental-Analysis.sql) | SQL business analysis |
-| [Tableau Public Dashboard](https://public.tableau.com/views/Bike_Rental_17873311789340/Dashboard2?:language=en-US&:display_count=n&:origin=viz_share_link) | Interactive Tableau dashboard |
+| [Raw Data](data/Netflix-Raw-Data.xlsx) | Original simulated customer dataset |
+| [Cleaned Data](data/Netflix-Cleaned-Data.csv) | Prepared dataset used for analysis |
+| [Python Analysis](notebooks/Netflix-Analysis.ipynb) | Python data cleaning and analysis |
+| [SQL Analysis](sql/Netflix-Analysis.sql) | SQL business analysis |
+| [Power BI Dashboard](dashboard/Netflix-Dashboard.pbix) | Power BI dashboard file |
+| [Final Report](reports/Netflix_Final_Report.pdf) | Complete project report |
+| [Dashboard Page 1](visuals/Dashboard-1.png) | Customer and subscription dashboard |
+| [Dashboard Page 2](visuals/Dashboard-2.png) | Content and engagement dashboard |
+| [Finding 1](visuals/Finding-1.png) | Customer account status |
+| [Finding 2](visuals/Finding-2.png) | Subscription plans |
+| [Finding 3](visuals/Finding-3.png) | Average watch hours by genre |
+| [Finding 4](visuals/Finding-4.png) | Average watch hours over time |
+| [Finding 5](visuals/Finding-5.png) | TV shows versus movies |
 
 # Conclusion
 
